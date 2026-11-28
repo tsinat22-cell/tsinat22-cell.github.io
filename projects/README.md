@@ -1,3 +1,3 @@
-# Technical Projects
+# Technical projects
 
-A collection of technical projects, practical labs, and documentation covering software quality assurance, IT support, software development, and database technologies.
+Project pages and reproducible practice assets. Synthetic examples are labeled; personal execution remains pending.
