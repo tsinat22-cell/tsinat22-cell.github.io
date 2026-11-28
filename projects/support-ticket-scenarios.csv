@@ -1,0 +1,7 @@
+Ticket ID,Issue,Impact,Priority,Diagnostic plan,Resolution to verify,Escalation trigger,Status
+INC-001,Outlook cannot send,One user,Medium,Check connectivity and offline mode; compare web Outlook,Send test email,Service outage or quota policy,Simulation
+INC-002,Account locked,One user,Medium,Verify identity; inspect lockout source,Authorized unlock and sign-in test,Repeated lockout or suspicious activity,Simulation
+INC-003,VPN unavailable,Remote user,High,Check internet and profile; capture error,Authorized reconnect and access test,Gateway or certificate failure,Simulation
+INC-004,Printer offline,One team,Medium,Check power and queue and network,Print test page,Hardware fault,Simulation
+INC-005,Teams audio,One user,Low,Check device and permissions,Test call,Managed policy issue,Simulation
+INC-006,Phishing report,Potential account risk,High,Preserve report; follow security process,Security team confirms containment,Suspected compromise,Simulation

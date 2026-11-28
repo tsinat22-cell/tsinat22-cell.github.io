@@ -1,13 +1,13 @@
-ID,Area,Scenario,Data,Expected,Actual,Status
-QA-01,Login,Valid credentials,standard_user / secret_sauce,Inventory page,,Not run
-QA-02,Login,Wrong password,standard_user / invalid,Error; no session,,Not run
-QA-03,Login,Locked account,locked_out_user / secret_sauce,Locked-out error,,Not run
-QA-04,Login,Empty fields,blank / blank,Required-field error,,Not run
-QA-05,Cart,Add item,Backpack,Badge increments; item in cart,,Not run
-QA-06,Cart,Remove item,Backpack in cart,Item removed; badge updates,,Not run
-QA-07,Cart,Multiple items,Two distinct products,Both items listed,,Not run
-QA-08,Checkout,Missing postal code,First and last name only,Validation error,,Not run
-QA-09,Checkout,Valid checkout,Synthetic name and postal code,Order confirmation,,Not run
-QA-10,Session,Logout,Logged-in user,Login page; inventory protected,,Not run
-QA-11,Sorting,Price ascending,Inventory sort,Prices nondecreasing,,Not run
-QA-12,Session,Direct URL,Inventory URL without session,Access blocked,,Not run
+Test ID,Requirement ID,Feature,Scenario,Priority,Preconditions,Test data,Steps,Expected result,Actual result,Status,Environment,Execution date,Defect ID,Evidence
+QA-01,REQ-LOGIN,Login,Valid credentials,High,Fresh session; reset app state between cases,standard_user / secret_sauce,Open login page; enter standard_user and secret_sauce; click Login.,Inventory page,,Not run,,,,
+QA-02,REQ-LOGIN,Login,Wrong password,High,Fresh session; reset app state between cases,standard_user / invalid,Open login page; enter standard_user and invalid; click Login.,Error; no session,,Not run,,,,
+QA-03,REQ-LOGIN,Login,Locked account,Medium,Fresh session; reset app state between cases,locked_out_user / secret_sauce,Enter locked_out_user and secret_sauce; click Login.,Locked-out error,,Not run,,,,
+QA-04,REQ-LOGIN,Login,Empty fields,Medium,Fresh session; reset app state between cases,blank / blank,Leave both fields empty; click Login.,Required-field error,,Not run,,,,
+QA-05,REQ-CART,Cart,Add item,High,Fresh session; reset app state between cases,Backpack,Log in as standard_user; add Backpack; open cart.,Badge increments; item in cart,,Not run,,,,
+QA-06,REQ-CART,Cart,Remove item,Medium,Fresh session; reset app state between cases,Backpack in cart,Log in; add Backpack; open cart; click Remove.,Item removed; badge updates,,Not run,,,,
+QA-07,REQ-CART,Cart,Multiple items,Medium,Fresh session; reset app state between cases,Two distinct products,Log in; add Backpack and Bike Light; open cart.,Both items listed,,Not run,,,,
+QA-08,REQ-CHECKOUT,Checkout,Missing postal code,Medium,Fresh session; reset app state between cases,First and last name only,Log in; add Backpack; open cart; Checkout; enter first and last name only; Continue.,Validation error,,Not run,,,,
+QA-09,REQ-CHECKOUT,Checkout,Valid checkout,High,Fresh session; reset app state between cases,Synthetic name and postal code,"Log in; add Backpack; open cart; Checkout; enter Test, User, M1M 1M1; Continue; Finish.",Order confirmation,,Not run,,,,
+QA-10,REQ-SESSION,Session,Logout,High,Fresh session; reset app state between cases,Logged-in user,Log in; open menu; Logout; navigate directly to inventory.html.,Login page; inventory protected,,Not run,,,,
+QA-11,REQ-SORTING,Sorting,Price ascending,Medium,Fresh session; reset app state between cases,Inventory sort,Log in; select Price (low to high); compare all displayed prices.,Prices nondecreasing,,Not run,,,,
+QA-12,REQ-SESSION,Session,Direct URL,High,Fresh session; reset app state between cases,Inventory URL without session,Open a fresh private browser session; navigate directly to https://www.saucedemo.com/inventory.html.,Access blocked,,Not run,,,,

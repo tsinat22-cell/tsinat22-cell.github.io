@@ -38,6 +38,34 @@
           }
         }
       ]
+    },
+    {
+      "name": "Create mock post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "https://jsonplaceholder.typicode.com/posts",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Portfolio test\",\"body\":\"Synthetic data\",\"userId\":1}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Created\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Returned fields\", () => { const j = pm.response.json(); pm.expect(j.title).to.eql(\"Portfolio test\"); pm.expect(j.id).to.be.a(\"number\"); });"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

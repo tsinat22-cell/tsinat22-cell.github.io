@@ -1,0 +1,12 @@
+Application,Case,Expected,Actual,Status
+Ticket tracker,Create valid ticket,Open ticket appears,,Not run
+Ticket tracker,Blank subject,Submission rejected,,Not run
+Ticket tracker,Resolve and reopen,Status changes correctly,,Not run
+Ticket tracker,Filter open,Only open tickets shown,,Not run
+Ticket tracker,Refresh,Stored tickets persist,,Not run
+Inventory,Add valid SKU,Item appears,,Not run
+Inventory,Update same SKU,Existing item updated,,Not run
+Inventory,Negative quantity,Submission rejected,,Not run
+Inventory,Search,Matching rows displayed,,Not run
+Inventory,Delete,Item removed,,Not run
+Inventory,Refresh,Stored items persist,,Not run
