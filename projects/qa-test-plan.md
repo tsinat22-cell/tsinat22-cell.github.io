@@ -12,4 +12,4 @@ Run smoke tests QA-01, QA-05 and QA-09 first. Then run negative, functional and 
 Entry: demo reachable, credentials available and browser ready. Exit: all 12 cases attempted; critical failures documented; blocked cases identified. Do not report a pass without observation.
 
 ## Reporting
-Report executed, passed, failed and blocked counts separately. Link defects to test IDs; retest fixes before closure. Current status: test design prepared; execution not recorded.
+Report executed, passed, failed and blocked counts separately. Link defects to test IDs; retest fixes before closure. Execution recorded November 28, 2026: 12 functional scenarios passed in Microsoft Edge on Windows, based on reviewed candidate screenshots. A potential UI clipping issue requires follow-up. Screenshot files are prepared locally and not yet hosted.
